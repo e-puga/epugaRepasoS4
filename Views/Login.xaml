@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="epugaRepasoS4.Views.Login"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Login">
+    <ContentPage.Resources>
+        <Style x:Key="estiloEntry" TargetType="Entry">
+            <Setter Property="BackgroundColor" Value="Aqua" />
+
+        </Style>
+    </ContentPage.Resources>
+
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+            <Label
+                FontSize="20"
+                HorizontalOptions="Center"
+                Text="Ventana de Login"
+                TextColor="Blue"
+                VerticalOptions="Center" />
+
+            <Image MaximumHeightRequest="100" Source="dotnet_bot.png" />
+            <Entry
+                x:Name="txtUsuario"
+                Placeholder="Ingresa el usuario"
+                Style="{x:StaticResource estiloEntry}" />
+
+            <Entry
+                x:Name="txtContrasenia"
+                BackgroundColor="Red"
+                IsPassword="true"
+                Placeholder="Ingresa la contraseña"
+                Style="{x:StaticResource estiloEntry}" />
+
+            <Button
+                x:Name="btnIniciar"
+                Clicked="btnIniciar_Clicked"
+                Text="Iniciar Sesión" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

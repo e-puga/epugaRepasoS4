@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|c:\\users\\master\\documents\\proyectos.net\\epugarepasos4\\views\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|solutionrelative:views\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|c:\\users\\master\\documents\\proyectos.net\\epugarepasos4\\views\\tres.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|solutionrelative:views\\tres.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|c:\\users\\master\\documents\\proyectos.net\\epugarepasos4\\views\\dos.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|solutionrelative:views\\dos.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|c:\\users\\master\\documents\\proyectos.net\\epugarepasos4\\views\\dos.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|solutionrelative:views\\dos.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|c:\\users\\master\\documents\\proyectos.net\\epugarepasos4\\views\\tres.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|solutionrelative:views\\tres.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|c:\\users\\master\\documents\\proyectos.net\\epugarepasos4\\views\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|solutionrelative:views\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|c:\\users\\master\\documents\\proyectos.net\\epugarepasos4\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7429FC00-0912-435A-8EB8-6B6866A44907}|epugaRepasoS4.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dos.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\Views\\dos.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\dos.xaml.cs",
+              "ToolTip": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\Views\\dos.xaml.cs",
+              "RelativeToolTip": "Views\\dos.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:15:31.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "tres.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\Views\\tres.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\tres.xaml.cs",
+              "ToolTip": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\Views\\tres.xaml.cs",
+              "RelativeToolTip": "Views\\tres.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:15:30.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\Views\\Login.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\Login.xaml.cs",
+              "ToolTip": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\Views\\Login.xaml.cs",
+              "RelativeToolTip": "Views\\Login.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:07:00.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T02:05:06.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "tres.xaml",
+              "DocumentMoniker": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\Views\\tres.xaml",
+              "RelativeDocumentMoniker": "Views\\tres.xaml",
+              "ToolTip": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\Views\\tres.xaml",
+              "RelativeToolTip": "Views\\tres.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T02:04:48.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dos.xaml",
+              "DocumentMoniker": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\Views\\dos.xaml",
+              "RelativeDocumentMoniker": "Views\\dos.xaml",
+              "ToolTip": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\Views\\dos.xaml",
+              "RelativeToolTip": "Views\\dos.xaml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwB4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T02:04:35.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\Views\\Login.xaml",
+              "RelativeDocumentMoniker": "Views\\Login.xaml",
+              "ToolTip": "C:\\Users\\Master\\Documents\\Proyectos.NET\\epugaRepasoS4\\Views\\Login.xaml",
+              "RelativeToolTip": "Views\\Login.xaml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T02:04:19.129Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
